@@ -10,7 +10,7 @@ export default defineConfig((env) =>
       alias: {
         [pack.name]: path.resolve(import.meta.dirname, '..'),
       },
-      conditions: ['ak-react-native-contact-picker-source'],
+      conditions: ['kapooraryan-react-native-contact-picker-source'],
       dedupe: Object.keys(pack.peerDependencies),
     },
   })

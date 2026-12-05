@@ -1,12 +1,12 @@
 {
-  "name": "@ak/react-native-contact-picker",
+  "name": "@kapooraryan/react-native-contact-picker",
   "version": "0.0.1",
   "description": "Permission-free native contact picker for React Native: single or multi-select, phone numbers and emails. Uses the Android 17 Contact Picker (with ACTION_PICK fallback) and iOS CNContactPickerViewController. Works on the Old and New Architecture.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
   "exports": {
     ".": {
-      "ak-react-native-contact-picker-source": "./src/index.tsx",
+      "kapooraryan-react-native-contact-picker-source": "./src/index.tsx",
       "types": "./lib/typescript/src/index.d.ts",
       "default": "./lib/module/index.js"
     },
@@ -30,7 +30,7 @@
     "!**/.*"
   ],
   "scripts": {
-    "example": "yarn workspace @ak/react-native-contact-picker-example",
+    "example": "yarn workspace @kapooraryan/react-native-contact-picker-example",
     "clean": "del-cli android/build example/android/build example/android/app/build example/ios/build lib",
     "prepare": "bob build",
     "typecheck": "tsc",
@@ -53,14 +53,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kapooraryan/ak-react-native-contact-picker.git"
+    "url": "git+https://github.com/kapooraryan/react-native-system-contact-picker.git"
   },
   "author": "Aryan Kapoor <kapoor95aryan@gmail.com> (https://github.com/kapooraryan)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/kapooraryan/ak-react-native-contact-picker/issues"
+    "url": "https://github.com/kapooraryan/react-native-system-contact-picker/issues"
   },
-  "homepage": "https://github.com/kapooraryan/ak-react-native-contact-picker#readme",
+  "homepage": "https://github.com/kapooraryan/react-native-system-contact-picker#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
@@ -143,7 +143,7 @@
       "customExportConditions": [
         "require",
         "react-native",
-        "ak-react-native-contact-picker-source"
+        "kapooraryan-react-native-contact-picker-source"
       ]
     },
     "modulePathIgnorePatterns": [

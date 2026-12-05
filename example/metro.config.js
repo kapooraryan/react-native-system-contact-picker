@@ -13,7 +13,7 @@ const root = path.resolve(__dirname, '..');
 const config = withMetroConfig(getDefaultConfig(__dirname), {
   root,
   dirname: __dirname,
-  conditions: ['ak-react-native-contact-picker-source'],
+  conditions: ['kapooraryan-react-native-contact-picker-source'],
 });
 
 module.exports = config;

@@ -2,12 +2,12 @@
   "compilerOptions": {
     "rootDir": ".",
     "paths": {
-      "@ak/react-native-contact-picker": ["./src/index"]
+      "@kapooraryan/react-native-contact-picker": ["./src/index"]
     },
     "allowUnreachableCode": false,
     "allowUnusedLabels": false,
     "customConditions": [
-      "ak-react-native-contact-picker-source",
+      "kapooraryan-react-native-contact-picker-source",
       "react-native-strict-api"
     ],
     "esModuleInterop": true,

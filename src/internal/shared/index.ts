@@ -7,7 +7,7 @@ import {
   type PickOptions,
 } from '../../types';
 
-export const PACKAGE_NAME = '@ak/react-native-contact-picker';
+export const PACKAGE_NAME = '@kapooraryan/react-native-contact-picker';
 
 export const UNSUPPORTED_CAPABILITIES: Capabilities = Object.freeze({
   isAvailable: false,

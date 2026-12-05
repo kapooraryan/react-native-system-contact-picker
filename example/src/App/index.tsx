@@ -7,7 +7,7 @@ import {
   PickContactsError,
   type ContactField,
   type PickedContact,
-} from '@ak/react-native-contact-picker';
+} from '@kapooraryan/react-native-contact-picker';
 import { colors } from '../colors';
 
 const capabilities = getCapabilities();

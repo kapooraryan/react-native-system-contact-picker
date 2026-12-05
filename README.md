@@ -1,6 +1,6 @@
-# @ak/react-native-contact-picker
+# @kapooraryan/react-native-contact-picker
 
-**@ak/react-native-contact-picker** lets users pick contacts with the system contact picker on Android, iOS and the web. Your app never asks for contacts permission: it only receives the contacts the user chooses.
+**@kapooraryan/react-native-contact-picker** lets users pick contacts with the system contact picker on Android, iOS and the web. Your app never asks for contacts permission: it only receives the contacts the user chooses.
 
 ## Features
 
@@ -15,7 +15,7 @@
 ## Installation
 
 ```sh
-npm i @ak/react-native-contact-picker
+npm i @kapooraryan/react-native-contact-picker
 ```
 
 On iOS, install the pod:
@@ -43,7 +43,7 @@ On the web, the page must be served over HTTPS, and `pickContacts` must be calle
 ### Pick one contact
 
 ```ts
-import { pickContact } from '@ak/react-native-contact-picker'
+import { pickContact } from '@kapooraryan/react-native-contact-picker'
 
 const contact = await pickContact()
 
@@ -57,7 +57,7 @@ if (contact) {
 ### Pick several contacts
 
 ```ts
-import { pickContacts } from '@ak/react-native-contact-picker'
+import { pickContacts } from '@kapooraryan/react-native-contact-picker'
 
 const contacts = await pickContacts({
   fields: ['phone', 'email'],
@@ -92,7 +92,7 @@ interface PickedContact {
 
 ```tsx
 import { Button } from 'react-native'
-import { getCapabilities, pickContacts } from '@ak/react-native-contact-picker'
+import { getCapabilities, pickContacts } from '@kapooraryan/react-native-contact-picker'
 
 export function InviteFriendsButton() {
   if (!getCapabilities().supportsMultipleSelection) return null
@@ -119,7 +119,7 @@ export function InviteFriendsButton() {
 Errors are thrown as `PickContactsError`, with a `code`:
 
 ```ts
-import { pickContacts, PickContactsError } from '@ak/react-native-contact-picker'
+import { pickContacts, PickContactsError } from '@kapooraryan/react-native-contact-picker'
 
 try {
   const contacts = await pickContacts()
