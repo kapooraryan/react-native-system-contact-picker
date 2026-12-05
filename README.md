@@ -151,6 +151,8 @@ Invalid options, such as `maxContacts: 0`, throw a `TypeError`.
 
 On iOS and the web, the picker has no setting for a limit, so the user can select more than `maxContacts`. The extra contacts are dropped before the result is returned, and which ones are dropped isn't guaranteed.
 
+On Android 17, the system picker allows at most 100 contacts per pick, so `'unlimited'` and larger `maxContacts` values are capped at 100.
+
 ## Limitations
 
 - Only names, phone numbers and email addresses are returned. Photos, addresses and other details are not.
