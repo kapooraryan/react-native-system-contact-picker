@@ -1,6 +1,6 @@
 {
   "name": "@ak/react-native-contact-picker",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "description": "Permission-free native contact picker for React Native: single or multi-select, phone numbers and emails. Uses the Android 17 Contact Picker (with ACTION_PICK fallback) and iOS CNContactPickerViewController. Works on the Old and New Architecture.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
