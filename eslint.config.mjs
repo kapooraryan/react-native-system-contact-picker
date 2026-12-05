@@ -24,6 +24,19 @@ export default defineConfig([
     },
   },
   {
+    files: ['**/*.ts', '**/*.tsx'],
+    rules: {
+      '@typescript-eslint/no-explicit-any': 'error',
+      'no-restricted-syntax': [
+        'error',
+        {
+          selector: 'TSUnknownKeyword',
+          message: 'Do not use `unknown`: describe the actual type instead.',
+        },
+      ],
+    },
+  },
+  {
     ignores: ['node_modules/', 'lib/', 'example/dist/'],
   },
 ]);

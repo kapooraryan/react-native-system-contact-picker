@@ -1,33 +1,44 @@
 ext.ReactNativeContactPicker = [
-  minSdkVersion: 24,
-  compileSdkVersion: 36
+  minSdkVersion    : 26,
+  compileSdkVersion: 35,
 ]
 
-ext.getExtOrDefault = { prop ->
-  if (rootProject.ext.has(prop)) {
-    return rootProject.ext.get(prop)
-  }
-
-  return ReactNativeContactPicker[prop]
+def extOrDefault(String prop) {
+  def value = rootProject.ext.has(prop) ? rootProject.ext.get(prop) : ReactNativeContactPicker[prop]
+  return value as Integer
 }
 
+def newArch = rootProject.findProperty("newArchEnabled")?.toString() == "true"
 
 apply plugin: "com.android.library"
 
-if (project.extensions.findByName("kotlin") == null) {
-  apply plugin: "kotlin-android"
+if (newArch) {
+  apply plugin: "com.facebook.react"
 }
 
-
-apply plugin: "com.facebook.react"
-
 android {
-  namespace "com.ak.reactnativecontactpicker"
+  namespace = "com.ak.reactnativecontactpicker"
 
-  compileSdkVersion getExtOrDefault("compileSdkVersion")
+  compileSdk = extOrDefault("compileSdkVersion")
 
   defaultConfig {
-    minSdkVersion getExtOrDefault("minSdkVersion")
+    minSdk = extOrDefault("minSdkVersion")
+    buildConfigField "boolean", "IS_NEW_ARCHITECTURE_ENABLED", newArch.toString()
+  }
+
+  buildFeatures {
+    buildConfig = true
+  }
+
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+
+  sourceSets {
+    main {
+      java.srcDirs += [newArch ? "src/newarch/java" : "src/oldarch/java"]
+    }
   }
 }
 

@@ -13,8 +13,9 @@ Pod::Spec.new do |s|
   s.platforms    = { :ios => min_ios_version_supported }
   s.source       = { :git => "https://github.com/kapooraryan/ak-react-native-contact-picker.git", :tag => "v#{s.version}" }
 
-  s.source_files = "ios/**/*.{h,m,mm,swift,cpp}"
+  s.source_files = "ios/**/*.{h,m,mm}"
   s.private_header_files = "ios/**/*.h"
+  s.frameworks   = "Contacts", "ContactsUI"
 
   install_modules_dependencies(s)
 end

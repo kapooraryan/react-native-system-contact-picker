@@ -1,2 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!--
+    Intentionally NO READ_CONTACTS permission.
+    Both the Android 17 Contact Picker and the ACTION_PICK fallback grant
+    temporary read access to only what the user selected.
+  -->
 </manifest>
